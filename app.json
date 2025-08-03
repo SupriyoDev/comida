@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "expo-nativewind-appwrite",
-    "slug": "expo-nativewind-appwrite",
+    "name": "comida",
+    "slug": "comida",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "exponativewindappwrite",
+    "scheme": "comida",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {

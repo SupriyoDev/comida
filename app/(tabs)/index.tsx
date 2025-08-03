@@ -5,7 +5,7 @@ export default function Index() {
   return (
     <SafeAreaView className="h-full w-full bg-white">
       <Text className="text-green-600 font-bold text-3xl text-center">
-        Edit app/index.tsx to edit this screen.{" "}
+        Edit app/index.tsx to edit this screen.
       </Text>
     </SafeAreaView>
   );
